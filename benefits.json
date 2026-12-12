@@ -1,0 +1,97 @@
+{
+  "global": {
+    "year": "2026",
+    "next_update": "01.01.2027"
+  },
+  "burgergeld": {
+    "rbs_1": "563",
+    "rbs_2": "506",
+    "rbs_3": "451",
+    "rbs_4": "471",
+    "rbs_5": "390",
+    "rbs_6": "357",
+    "freibetrag_grund": "100"
+  },
+  "grundsicherung": {
+    "rbs_1": "563",
+    "rbs_2": "506",
+    "vermoegen_single": "10000",
+    "vermoegen_partner": "10000"
+  },
+  "mehrbedarf": {
+    "pregnancy_percent": "17",
+    "single_parent_min_percent": "12",
+    "single_parent_max_percent": "60",
+    "disability_g_percent": "17",
+    "decentral_water_rbs1_percent": "2.3"
+  },
+  "kdu": {
+    "karenzzeit_months": "12"
+  },
+  "alg1": {
+    "rate_without_children": "60",
+    "rate_with_children": "67",
+    "min_insurance_months": "12",
+    "period_months": "30",
+    "bbg_monthly": "8450"
+  },
+  "wohngeld": {
+    "co2_component_single": "14.40",
+    "klimakomponente_single": "19.20"
+  },
+  "kindergeld": {
+    "amount": "259",
+    "max_age_general": "18",
+    "max_age_education": "25"
+  },
+  "kiz": {
+    "max_amount": "297",
+    "min_income_couples": "900",
+    "min_income_single": "600"
+  },
+  "unterhaltsvorschuss": {
+    "age_0_5": "227",
+    "age_6_11": "299",
+    "age_12_17": "394"
+  },
+  "elterngeld": {
+    "min_amount": "300",
+    "max_amount": "1800",
+    "basis_months": "12",
+    "plus_months": "24",
+    "income_limit": "175000"
+  },
+  "mutterschaftsgeld": {
+    "kk_max_daily": "13",
+    "bas_max_one_time": "210",
+    "protection_weeks_before": "6",
+    "protection_weeks_after": "8"
+  },
+  "pflegegeld": {
+    "grad_2": "347",
+    "grad_3": "599",
+    "grad_4": "800",
+    "grad_5": "990",
+    "entlastungsbetrag": "131"
+  },
+  "em_rente": {
+    "hinzuverdienst_full": "20763.75",
+    "hinzuverdienst_partial": "41527.50",
+    "min_zurechnungszeit_age": "66"
+  },
+  "schwerbehinderten": {
+    "min_gdb": "50",
+    "gleichstellung_gdb": "30",
+    "extra_vacation_days": "5",
+    "pauschbetrag_gdb50": "1140",
+    "pauschbetrag_gdb100": "2840"
+  },
+  "asylb": {
+    "rbs_1_single": "455",
+    "rbs_2_couple": "409",
+    "rbs_3_adult_institution": "365",
+    "rbs_4_age_14_17": "405",
+    "rbs_5_age_6_13": "337",
+    "rbs_6_age_0_5": "309"
+  }
+}
