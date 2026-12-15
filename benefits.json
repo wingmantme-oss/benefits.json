@@ -40,9 +40,25 @@
     "period_months": "30",
     "bbg_monthly": "8450"
   },
-  "wohngeld": {
+   "wohngeld": {
     "co2_component_single": "14.40",
-    "klimakomponente_single": "19.20"
+    "klimakomponente_single": "19.20",
+    "heizkosten_total_single": "110.40",
+    "max_rent_1p_ms1": "490.60",
+    "max_rent_1p_ms2": "537.60",
+    "max_rent_1p_ms3": "585.60",
+    "max_rent_1p_ms4": "640.60",
+    "max_rent_1p_ms5": "691.60",
+    "max_rent_1p_ms6": "744.60",
+    "max_rent_1p_ms7": "806.60",
+    "max_rent_3p_ms1": "720.80",
+    "max_rent_3p_ms4": "936.80",
+    "max_rent_3p_ms7": "1174.80",
+    "income_limit_1p_ms1": "1443",
+    "income_limit_1p_ms4": "1541",
+    "income_limit_1p_ms7": "1619",
+    "min_payout_monthly": "10",
+    "approval_months": "12"
   },
   "kindergeld": {
     "amount": "259",
