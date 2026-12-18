@@ -75,13 +75,20 @@
     "age_6_11": "299",
     "age_12_17": "394"
   },
-  "elterngeld": {
+    "elterngeld": {
     "min_amount": "300",
     "max_amount": "1800",
     "basis_months": "12",
     "plus_months": "24",
+    "partner_bonus_min": "75",
+    "partner_bonus_max": "300",
+    "partner_bonus_min_months": "2",
+    "partner_bonus_max_months": "4",
+    "partner_bonus_min_hours": "24",
+    "partner_bonus_max_hours": "32",
     "income_limit": "175000"
   },
+
   "mutterschaftsgeld": {
     "kk_max_daily": "13",
     "bas_max_one_time": "210",
