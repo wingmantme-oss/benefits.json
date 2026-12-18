@@ -67,8 +67,14 @@
   },
   "kiz": {
     "max_amount": "297",
+    "sofortzuschlag": "25",
     "min_income_couples": "900",
-    "min_income_single": "600"
+    "min_income_single": "600",
+    "income_reduction_percent": "45",
+    "max_age": "25",
+    "approval_months": "6",
+    "vermoegen_single": "15000",
+    "vermoegen_couple": "30000"
   },
   "unterhaltsvorschuss": {
     "age_0_5": "227",
