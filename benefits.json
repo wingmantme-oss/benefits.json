@@ -74,7 +74,7 @@
     "max_age": "25",
     "approval_months": "6",
     "vermoegen_single": "15000",
-    "vermoegen_couple": "30000"
+    "vermoegen_couple": "55000"
   },
   "unterhaltsvorschuss": {
     "age_0_5": "227",
