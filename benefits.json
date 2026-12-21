@@ -76,10 +76,10 @@
     "vermoegen_single": "15000",
     "vermoegen_couple": "55000"
   },
-   "unterhaltsvorschuss": {
-    "mindestunterhalt_0_5": "486",
-    "mindestunterhalt_6_11": "558",
-    "mindestunterhalt_12_17": "653",
+   "unter-s": {
+    "mind_0_5": "486",
+    "mind_6_11": "558",
+    "mindt_12_17": "653",
     "age_0_5": "227",
     "age_6_11": "299",
     "age_12_17": "394"
