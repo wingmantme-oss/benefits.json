@@ -20,8 +20,13 @@
   "grundsicherung": {
     "rbs_1": "563",
     "rbs_2": "506",
+    "rbs_3": "451",
+    "rbs_4": "471",
+    "rbs_5": "390",
+    "rbs_6": "357",
     "vermoegen_single": "10000",
-    "vermoegen_partner": "10000"
+    "vermoegen_partner": "10000",
+    "children_income_limit": "100.000"
   },
   "mehrbedarf": {
     "pregnancy_percent": "17",
