@@ -122,12 +122,28 @@
     "hinzuverdienst_partial": "41527.50",
     "min_zurechnungszeit_age": "66"
   },
-  "schwerbehinderten": {
+   "schwerbehinderten": {
     "min_gdb": "50",
     "gleichstellung_gdb": "30",
     "extra_vacation_days": "5",
+    "pauschbetrag_gdb20": "384",
+    "pauschbetrag_gdb30": "620",
+    "pauschbetrag_gdb40": "860",
     "pauschbetrag_gdb50": "1140",
-    "pauschbetrag_gdb100": "2840"
+    "pauschbetrag_gdb60": "1440",
+    "pauschbetrag_gdb70": "1780",
+    "pauschbetrag_gdb80": "2120",
+    "pauschbetrag_gdb90": "2460",
+    "pauschbetrag_gdb100": "2840",
+    "pauschbetrag_special_h_bl_tbl": "7400",
+    "wertmarke_12_months": "104",
+    "wertmarke_6_months": "53",
+    "fahrtkosten_base": "900",
+    "fahrtkosten_high": "4500",
+    "pflege_pauschbetrag_pg2": "600",
+    "pflege_pauschbetrag_pg3": "1100",
+    "pflege_pauschbetrag_pg4_5": "1800",
+    "kfz_steuer_discount_percent": "50"
   },
   "asylb": {
     "rbs_1_single": "455",
