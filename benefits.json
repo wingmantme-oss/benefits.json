@@ -146,11 +146,23 @@
     "kfz_steuer_discount_percent": "50"
   },
   "asylb": {
-    "rbs_1_single": "455",
-    "rbs_2_couple": "409",
-    "rbs_3_adult_institution": "365",
-    "rbs_4_age_14_17": "405",
-    "rbs_5_age_6_13": "337",
-    "rbs_6_age_0_5": "309"
+    "rbs_1_notwendig": "253",
+    "rbs_1_pocket": "202",
+    "rbs_1_total": "455",
+    "rbs_2_notwendig": "227",
+    "rbs_2_pocket": "182",
+    "rbs_2_total": "409",
+    "rbs_3_notwendig": "202",
+    "rbs_3_pocket": "163",
+    "rbs_3_total": "365",
+    "rbs_4_notwendig": "267",
+    "rbs_4_pocket": "138",
+    "rbs_4_total": "405",
+    "rbs_5_notwendig": "202",
+    "rbs_5_pocket": "135",
+    "rbs_5_total": "337",
+    "rbs_6_notwendig": "179",
+    "rbs_6_pocket": "130",
+    "rbs_6_total": "309"
   }
 }
