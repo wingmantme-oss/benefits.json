@@ -30,8 +30,9 @@
   },
   "mehrbedarf": {
     "pregnancy_percent": "17",
-    "single_parent_min_percent": "12",
-    "single_parent_max_percent": "60",
+    "single_parent": "36",
+    "child_min_percent": "12",
+    "child_max_percent": "60",
     "disability_g_percent": "17",
     "decentral_water_rbs1_percent": "2.3"
   },
